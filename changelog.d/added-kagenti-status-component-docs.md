@@ -1,0 +1,1 @@
+- Added component reference documentation for `KagentiStatusCard` (`docs/components/KagentiStatus.md`) and indexed it in `docs/README.md`.

@@ -60,6 +60,7 @@ This index covers the Markdown and YAML documentation files in `docs/` and group
 | [components/HardwareLeaderboard.md](components/HardwareLeaderboard.md) | Component reference for the Hardware Leaderboard (llm-d Benchmarks) dashboard card. |
 | [components/IngressStatus.md](components/IngressStatus.md) | Component reference for the Ingress Status (Services suite, config-driven via UnifiedCard) dashboard card. |
 | [components/JobStatus.md](components/JobStatus.md) | Component reference for the Job Status (Workloads suite) dashboard card. |
+| [components/KagentiStatus.md](components/KagentiStatus.md) | Component reference for the Kagenti Status (Kagenti suite lead, demo-until-installed specimen) dashboard card. |
 | [components/KVCacheMonitor.md](components/KVCacheMonitor.md) | Component reference for the KV Cache Monitor (llm-d) dashboard card. |
 | [components/LatencyBreakdown.md](components/LatencyBreakdown.md) | Component reference for the Latency Breakdown (llm-d Benchmarks) dashboard card. |
 | [components/NightlyE2EStatus.md](components/NightlyE2EStatus.md) | Component reference for the Nightly E2E Status (llm-d Benchmarks) dashboard card. |
